@@ -188,164 +188,318 @@ fclone shell bot：基于shell-bot，通过telegram机器人使用fclone转存Go
 # 常用机器人:
 下面的还没整理
 @ComenBot:留言本
+
 @CommentsBot:留言本,所有留言在一个新建网页中显示
+
 @anycombot:自动加评论按钮,点赞按钮,分享facebook,twitter,vk按钮
+
 @groupagreebot(失效中):留言本,投票等功能
+
 @vote:用来创建投票 ,最多十项
+
 @multi_vote_bot:创建可多项选择的投票,匿名投票
+
 @groupdisagreebot:投票,选项不受限制,用户可自主追加选项
+
 @homegroupagreebot
+
 @advancedpollbot
+
 @shizzlegroupagreebot
+
 @ultimate_pollbot:有丰富功能的投票bot,可以追加选项,可多选,可匿名
+
 @shizzlegroupagreebot:速度很慢,投票等功能
+
 @like:带点赞等表情按钮的发言
+
 @bold:Markdown bot 格式化输入,输入： @bold this is bold , this is Italic , and this is some code withbold。即可得到。
+
 @inlinebubot:这个机器人可以用简单的语法来发送按钮，不需要编程，解决telegram人类账户无法发送按钮的痛点。
+
 @mdrobot:Send me markdown text and I will format it for you
+
 @S4Channels:This bot will send formatted text to your
+
 @ControllerBot:适合频道所有者的机器人，可以帮助您创建丰富的帖子，查看统计数据等
+
 @PostBot:用于帮助生成自设按钮的发言
+
 @printfbot:帮助格式化文本后发布,例如加点赞,链接按钮,html，markdown或本机格式
+
 @BotsGramButtonsBot:按钮机器人
+
 @Buttoncreatingbot:制作按钮机器人
+
 @Qualitymovbot:制作按钮机器人
+
 @my_buttonbot:制作按钮机器人
+
 @TG_PostBot:制作按钮机器人
+
 @twittervid_bot:下载twitter视频
+
 @Instasave_bot 下载instagram。只需发送链接
+
 @youtube:YouTube视频搜索
+
 @YoutubeChannelsBot:本机器人为中文Youtuber开发，整合了Youtube Data API, 方便Youtuber群主管理自己的频道，同时本机器人还提供一些群里常用的功能
+
 @spambot:官方机器人,如果号因为发广告或者其他原因被限制,可以通过此机器人查到相关信息
+
 @tlgurbot:Get a public link for a photo/video/file with Telegram.
+
 @TransferRobot 传给机器人小于20mb的文件，其生成外部下载链接。链接没有被墙
+
 @txt2speechbot:文字转化为语音
+
 @ehForwarderBot:你可以在 Telegram 上收发微信消息，详情查看：http://www.appinn.com/eh-forwarder-bot/
+
 @socks5_bot:自动设置socks5代理,免翻墙登陆TG
+
 @JButler_bot：加密貨幣報價Bot
+
 @RSSHub_bot :万物皆可 RSS:RSSHub 是一个轻量、易于扩展的 RSS 生成器, 可以给任何奇奇怪怪的内容生成 RSS 订阅源
 @rsshubbot:已经失效
+
 @rsshub
+
 @telefeedbot(失效):Read rss feeds and social networks right in telegram
+
 @ChannelBroBot:Free Telegram Chat automation System ,能自动查找网站rss,可定制发送格式,最多三个RSS订阅
+
 @pstrbot:Send posts from different social networks to your channels,To use PosterBot you must create bot on @BotFather
+
 @chatfuelbot(失效):生成自己的机器人,可以定制YOUTUBE,TWITTER,RSS等
+
 @Manybot:Manybot可以让你创建自己的机器人。 发送消息，创建自定义命令和菜单。 按发送消息开始
+
 @LivegramBot:Livegram Bot is a builder of feedback bots for Telegram.
+
 @WikipediaLinkBot:使用[[]]或{{}}提供到中文維基百科的連結
+
 @vid:youtube搜索机器人,不需要加为好友或者加入进群,直接在群内或者聊天窗口输入@vid,即可搜索youtube视频
+
 @CorsaBot:把网页转化成telegra.ph贴子,是@chotamreaderbot的升级版
+
 @chotamreaderbot:即时预览,发送链接后可即时预览全文
+
 @ReadmeBot:显示链接页面的全文
+
 @apkdl_bot:下载安卓应用软件和游戏
+
 @tchannelsbot:英文群组频道列表。寻找 Telegram 中的频道用。
+
 @youtube:此机器人建议应用在个人、群组、频道。用来寻找热门 YouTube 影片，或可以指定订阅频道，一有新影片时通知。
+
 @leakip_bot:检查IP是否被telegram泄露
+
 @telegraph:This bot can help you log in on Telegra.ph, manage your articles, and get page view statistics.
+
 @JsonDumpBot:通过转发消息,能得到发消息人的UID
+
 @userinfobot:查看转发消息人的ID
+
 @getidsbot:This bot gives you telegram-internal information about messages
+
 @getidsstagingbot:通过转发消息,能得到发消息人的UID
+
 @myidbot:获取自己或者所有群的tg id
+
 @MTProxybot:Set up and manage Telegram MTProxy servers
+
 @gdprbot:这个机器人可以帮助你得到你在telegarm服务器上被保存数据的副本
+
 @WordFreqBot:统计组内用词频率
+
 @GifReverseBot:gif 时间线倒流
+
 @GmailBot:gmail官方
+
 @WhatAnimeBot:以图搜动漫
+
 @temp_mail_bot:可以随机生成一个 10分钟有效期 的临时邮箱，适用于临时注册
+
 @UserBot:检测本机信息,包括CPU温度,内存,IP地址等
+
 @LinkGeneratorBot:Tg 短网址服务
+
 @referbot:Tg 短网址服务
+
 @gohubioBot:短网址服务
+
 @filetobot 文件保存
+
 @filesbot 文件共享
+
 @thesafebot 文件加密与分享
+
 @hidetextbot:TG内生成一篇贴子,并且生成链接用于传播 (用来传播私密贴)
+
 @TransferRobot 传给机器人小于20mb的文件，其生成外部下载链接。链接没有被墙
+
 web_image_extractor_bot:一个从网页中批量获取图片并以图集形式发送的机器人,频道: @webimageextractor
+
 @junction_bot:从频道收集帖子，以便您可以在一个Feed中阅读它们。 也可以将消息转发给群聊和频道,免费版可订阅10个频道,收费版无限制
+
 @tagchannelbot:将群里指定标签的消息转发到频道
+
 @SingleFeedBot:频道聚合阅读机器人
+
 @GIFDownloader_bot:tg能把贴纸保存成gif的机器人
+
 @DownloadStickersBot:表情下载机器人
+
 @Stickerdownloadbot:表情下载机器人
+
 @stickersearchbot:表情搜索机器人
+
 @StFindBot:表情搜索机器人
+
 @EmojiWorldBot:表情搜索机器人
+
 channel2rssbot:可把频道生成rss
+
 @big_text_bot:文字转成图形发布
+
 @midi2wavebot:MIDI转MP3机器人
+
 @WhatAnimeBot 动漫搜索 ,发送动漫截图，机器人告诉你动漫信息及截图出处（精确到第几集几分几秒）里番也可以。
+
 @spotifybot:下载歌曲预听版
+
 @MusicHuntersBot:音乐机器人
+
 @u2bu_mp3_bot:音乐机器人,使用方法find 歌名,可在群使用
+
 @zenplayerbot:音乐机器人,/netease <空格>歌名或歌手名
+
 @WooMaiBot:音乐机器人,使用方法/netease 歌名 ,可在群使用,众多实用功能,获取个人信息,获取账号所在数据中心,二维码编码/解码,图片文字识别,被墙检测,生成较高强度随机数,获取贴纸图片,获取IP地址信息,ping,查询WHOIS信息,查询域名ICP备案信息,哈希明文查询
+
 @WebpageBot:更新instan view内容
 @imgurplusbot:Imgur图床机器人
+
 @DistortBot:图片扭曲机器人
+
 @NTT_X_BOT:可以绑定推特 可以创建私聊机器人,设置群自动回复,需要认证twitter帐号才能使用
+
 @gdriveme_bot:发送一个文件链接或者youtube地址,自动上传到 Google Drive
+
 @multiinoltrobot:将频道信息转发到群
+
 @LinkbaseBot:输入多个网址,然后在网址中搜索需要的内容
+
 @TgraphioBot:将telegra.ph,graph.orgt.metelegram.metelegram.org网站的贴转换成https://tgraph.io网贴,之前是避免网站封锁,但现在https://tgraph.io自己也被封锁了,似乎没有什么用了.
+
 @FreqRobot:限制发言者在一分钟或者一天发言次数
+
 @visiontest1bot:最好用的OCR识别机器人
+
 @imageToText_bot:最好用的OCR识别机器人
+
 @renamebot:telegram文件重命名
+
 @File_RenamerBot:telegram文件重命名
+
 @QR_Wizardbot:二维码机器人
+
 @QRCodeRoBot:二维码机器人
+
 @qrcrbot:二维码机器人
+
 @MakeQrBot:二维码机器人
+
 @BarQRCodeBot:二维码机器人
+
 @attachbot:将图片转换成隐形文字链接
+
 @nocaption_bot:清除视频文件附带文字
+
 @letmebot:可进行google,duckduckgo,youtube等搜索
+
 @multiple_pin_bot ：可以在群置顶多条消息
-@scihubot : access Scientific Papers for free via SciHub (https://www.reddit.com/r/TelegramBots/comments/dh94kt/scihubot_access_scientific_papers_for_free_via/)
+
+@scihubot : access Scientific Papers for free via SciHub 
+(https://www.reddit.com/r/TelegramBots/comments/dh94kt/scihubot_access_scientific_papers_for_free_via/)
 @QuizBot:测试题
+
 @alertbot:此机器人建议应用在个人。可以在指定时间后发送指定讯息给自己，是一个提醒工具
+
 @WikiRobot:周期性在群里发送消息
+
 @sticker_time_bot:每小时发送一张图片提醒时间
+
 @AntiHyperlinkBot:removes all messages which contain links
+
 @AntiArabicScriptBot:removes all messages which contain arabic script
+
 @SpamMeNotBot:protects your group from spam/flood attacks
+
 @AntiCommandBot:removes all messages which contain a /command
+
 @GroupOwnerBot.:More useful bots for group owners
+
 @drwebbot:Dr.Web（大蜘蛛）公司推出了一个实验性的 Telegram Bot，它可以检查网页链接和文件，并在包含威胁时发出警告。当你收到一个可疑文件时，可以将其转发到此 Bot 进行检查。注意：此 Bot 不能替代反病毒软件，因为它不能扫描移动设备或计算机，阻止恶意软件和修复受感染的设备。如果您想完全保护您的设备，我们建议您安装 Dr.Web Anti-Virus。将其拉入群组并配置好后，当发现群聊中发送文件存在威胁时，它就会及时提示：哪个文件有威胁，病毒名是什么，便于管理员进一步操作。（建议打开安静模式，让Bot 只有在检测到威胁时才发送通知）。单文件限制20M（Aquamarine）
+
 群组清理大师@GroupCleanupMasterBot:智能清除广告
+
 @grep_robot:删除含有黑名单词的发言
+
 @LookOnbot:广告杀手,只需要删除消息即可协助群管理清除广告,另有众多实用功能,包括禁止关联频道置顶,封杀病毒文件等
+
 @ProtectronBot:删除广告链接,短链接,转发,进出群消息,设置关键字黑名单,禁止刷屏,删除色情图片等,误杀比较多.
 @freqrobot:限制群员发言频率
+
 @adzhongjiezhe_bot:广告终结者,通过设置关键字来删除违规消息
+
 @DiscussUnpinBot:禁止关联频道群置顶
+
 @noexebot:自动删除exe、scr、com、cpl后缀的文件
+
 @daysandbox_bot:删除进群24小时新人转发,图片等信息
+
 @watchdog_robot:删除特定类型的信息,例如链接,贴纸,图片,语音信息,文件等等
+
 @noarab_bot:删除阿拉伯语和波斯语信息
+
 @lang_blocker_bot:删除指定语言的信息
+
 @HushRobot:禁止群聊天
 @joinhider_bot:删除进群退群提示信息
+
 @nohello_robot:删除欢迎信息
+
 @jung2_bot 统计群组中用户的发言数
+
 统计秘书@FengStatsBot:,本秘书做群中各种统计，发言次数等
+
 @MasterTagAlertBot 管理通知
+
 @imdb:IMDb查电影信息
+
 @uploadbot 神奇的普通URL網址轉TG檔案，单个文件限制500M,每天限制1GB。如果想更多空間可以買VIP
+
 @jobs_bot:telegram官方提供工作机会
+
 @sms24_me :提供电话号码用于接收短信
+
 http://teleme.io:TeleMe 是一款功能强大又方便好用的 Telegram 社群管理 Bot 机器人,收费,有免费额度
+
 @SearcheeBot:TG频道搜索机器人
+
 @BotListBot:bot搜索
+
 @ExploreTelegramBot:查找bot,频道,群,贴纸等
+
 @GroupHelpBot:群管bot,除了常用的命令,还可以查看近期不活跃名单,设置关键字自动回复
+
 @LimitatiBot:生成私聊机器人
+
 @callAdminsBot:给管理员发消息
+
 @hexlightning_bot:台灣人自己的黑名單機器人
-参考资料
+
+### 参考资料
 
 BotoStore：https://botostore.com/ 一个专门收录telegram bot的国外网站，过滤了垃圾邮件和成人内容的bot
 BotsArchive：https://botsarchive.com/ Telegram机器人档案，不收录成人内容的bottelegram频道：@BotsArchive
