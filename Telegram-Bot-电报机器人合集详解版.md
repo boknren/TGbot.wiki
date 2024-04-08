@@ -1,31 +1,5 @@
-🔥TRX能量 - 24小时自助ATM兑换机
+# 🔥TRX能量 - 24小时自助ATM兑换机
 兑换机器人 - [@Richon888_bot](https://t.me/Richon888_bot)
-
-# 文章目录
-## ​​telegram官方bot|机器人​​
-## ​​群组抽奖机器人​​
-​​协助管理群组机器人验证​​
-​​欢迎​​
-​​广告拦截​​
-​​管理​​
-​​群组统计​​
-​​自动回复​​
-​​匿名发布​​
-​​视频发布​​
-## ​​RSS订阅机器人：​​
-## ​​下载资源相关机器人bot​​
-## ​​下载YouTube视频音频机器人bot​​
-## ​​影视类机器人bot​​
-## ​​音乐机器人bot​​
-## ​​语言翻译机器人bot​​
-## ​​频道机器人bot​​
-## ​​邮箱相关机器人bot​​
-## ​​某些网站机器人bot​​
-## TRX能量兑换机器人bot - [@Richon888_bot](https://t.me/Richon888_bot)
-​​匿名交易​​
-​​查询TG账号信息​​
-​​常用机器人:下面的还没整理​​
-
 
 telegram（TG）在中国也叫电报，是个国外的聊天工具，提供频道、群组、机器人等功能。这里收集了多种功能不同的机器人，机器人可以帮助管理群组，可以提供翻译，可以代下文件，可以提醒网站更新等。
 
@@ -33,8 +7,13 @@ TG的官网已经被墙了，所以这篇文章提供的链接可能无法正常
 
 bot机器人的使用命令在聊天发送框输入“/”后会有提示。/help是帮助命令，一般机器人都可以使用它 来 了解如何使用这个机器人|bot。Telegram 机器人是什么，能干什么这太复杂了。一时半会也说不清楚，懂得自然懂，不懂得自己去各大TG群组学习之后再在下面认领你喜欢的机器人。
 
-## telegram官方bot|机器人
+# telegram官方bot|机器人
 @botfahter 管理机器人的官方bot，一般用不到它，放在第一位是因为要创建机器人的都要用到它。
+
+# telegram非官方bot|机器人
+# 🔥TRX能量 - 24小时自助ATM兑换机器人bot
+@Richon888_bot[@Richon888_bot](https://t.me/Richon888_bot) 稳定安全靠谱
+
 ## TG中文群组索引机器人bot
 @hao1234bot 【超级索引】：Telegram上的Hao123，频道大全，也有个频道，是发送关键词，然后BOT提供关键词相关群组的机器人。可以拉到群组使用。
 @zh_secretary_bot 【TGX-频道秘书】：TGX-索引公告板 @zh_secretary 的群组频道登记机器人，优点：和【TGCN-群组索引计划】差不多，又有可以看群组频道推荐的地方了，缺点：不能通过关键词查找
@@ -139,7 +118,7 @@ bot机器人的使用命令在聊天发送框输入“/”后会有提示。/hel
 @gdlink_bot GDlink：发送GD网盘单文件的分享链接给它，它会回复直链下载地址
 @GetPublicLinkBot:：将telegram文件转发给这个bot，它会生成外部下载链接让你可以用第三方下载工具（例如idm，迅雷等）下载，或者转存到你的GOOGLE云盘（需要先进行绑定）
 @MyPersonalBackupBot【MyBot】：在聊天中发送一个文件（文档、视频、照片、贴纸、音频、语音、gif），然后回复刚刚发送的文件，指令“save 文件名123”，那么以后发送“文件名123”给机器人，它会发送这个文件给你。
-## 下载YouTube视频音频机器人bot
+# 下载YouTube视频音频机器人bot
 @UploadsRobot【?UploadsBOT⚡️】：除了可以下YouTube，还可以代下直链文件。需要关注频道。有年龄等限制的视频可能无法下载。
 @TG_YouTubeBot【YouTube bot⚡️】：需要关注频道。有年龄等限制的视频可能无法下载。
 @YouTubeV2TGBot【YouTube】：需要关注频道。
@@ -149,15 +128,15 @@ bot机器人的使用命令在聊天发送框输入“/”后会有提示。/hel
 @YTAudioBot:下载youtube的音频内容,大文件无法下载。发YouTube的视频地址给它，它会上传音频到telegram并回复给你，所以下载会消耗你的梯子流量
 @VideoTubeBot:Downloads audio/video from YouTube.
 @AudioTubeBot:Downloads audio/video from YouTube.
-## 影视类机器人bot
+# 影视类机器人bot
 @Tv_subtitles_bot TV Subtitles：提供电视剧英文字幕
 @subtitle_dl_bot Subtitles：提供电影英文字幕
-## 音乐机器人bot
+# 音乐机器人bot
 @vkm_bot【VKM Bot】：发送歌手名字或歌曲名，会回复给你多个歌手歌曲供选择
 @vkmusic_bot【VK Music Bot】：和【VKM Bot】一样，发送歌手名字或歌曲名，会回复给你多个歌手歌曲供选择
 @ChinoNyanBot【チノ喵】:无损音乐免费直接下（支持QQ音乐 网易云 虾米。QQ无损可能无法获取（Aquamarine）
 @zenplayerbot【Zen Player】:无损音乐免费直接下，中文好像支持不太好，测试”海底“没搜索到歌曲
-## 语言翻译机器人bot
+# 语言翻译机器人bot
 @Translate:可将自己的发言翻译成英文及其他语言的机器人
 @bingdict_bot:基于Bing的词典、翻译功能
 @TranslateFather_bot:翻译机器人
@@ -166,11 +145,11 @@ bot机器人的使用命令在聊天发送框输入“/”后会有提示。/hel
 @lang_translate_bot:翻译机器人,可以在群组操作
 @The_Translator_bot:翻译机器人,可以在群组操作
 @YTranslateBot:翻译
-## ## 频道机器人bot
-投票
+# 频道机器人bot
+## 投票
 
 @channellikebot:Channel Like Bot , Utilities,这个Bot在频道中发布任何帖子后，都会自动添加带有两个投票按钮的消息。不需要别的了
-评论
+## 评论
 @jogle_channel_bot：此 bot 可以为您的频道提供回复和展示评论信息的入口，从而为频道提供互动的平台。只要添加这个BOT为频道管理员，然后私聊机器人 /help 根据提示操作。
 @discussbot：Telegram出的一个评论机器人，官方网站是 https://comments.app ，这个网站提供2个功能，左边的是此机器人，将它加入你的频道，之后你发表的内容下方会有一个按钮，点击会弹出一个网页，可在上面登录后留下评论，官方演示，注意：转发的内容好像是没有效果。右边的是一个可以给你的网站添加一个由telegram提供的第三方评论功能，评论的数据储存在TG的服务器，也需要登录TG账号才能评论，目前不支持中文，所以需要考虑你的国内用户注册TG账号的不便（TG的官网网页需要科学上网才能注册账号）。
 ## 邮箱相关机器人bot
@@ -179,19 +158,19 @@ bot机器人的使用命令在聊天发送框输入“/”后会有提示。/hel
 @HK_heroku_BOT：管理你的heroku账户。
 @ppuabot：如果在 https://nic.ua 申请pp.ua的免费域名，激活时会用到。
 @smsActivateruBot：https://sms-activate.ru 一个俄罗斯接码网站的机器人，暂时只知道绑定后登录会在TG里发消息提醒你。
-### 匿名交易
+## 匿名交易
 @MugglePayBot 【TG匿名支付钱包 – 麻瓜宝】：基于telegarm的电子钱包，匿名交易0手续费。安全性未知！
-### GIF查询
+## GIF查询
 @TumblrAce_bot【GIF出处查询机器人】：本机器人可以帮助您查找GIF动图的出处，查询需要使用积分，初始积分50分，首次使用时通过邀请链接访问可多得30分 https://t.me/tumblrace_bot?start=invite653942358
-### 小游戏
+## 小游戏
 @mine_sweeper_bot 【Minesweeper】：扫雷游戏 GitHub
-### 小说
+## 小说
 @xiaoshuobot：一个按照提示操作可以下载小说的机器人，提供的是TXT格式文件下载
-### 批量删除消息
+## 批量删除消息
 @delall_bot：可以删除你所有的频道或群组的消息。以管理员身份将bot添加到频道/群组（至少具有“删除消息”、“邀请用户”和“添加管理员”权限）
-### 查询TG账号信息
+## 查询TG账号信息
 @GetMyDateBot【Get Date】：一个简单的机器人，回复任何内容获得当前账号的ID和创建日期语言：意大利语|英语
-可自建机器人源码
+## 可自建机器人源码
 
 可能会和上面重复，此区域收集的是作者提供了代码，可以在自己服务器上使用的机器人
 
@@ -206,7 +185,8 @@ fclone shell bot：基于shell-bot，通过telegram机器人使用fclone转存Go
 使用教程：https://github.com/cgkings/fclone_shell_bot#安装步骤
 @TdPmBot：全功能 Telegram 私聊机器人以及创建器。能帮助您创建和管理 Telegram 私聊机器人。GitHub：https://github.com/TdBotProject/TdPmBot
 使用教程：https://github.com/TdBotProject/TdPmBot#安装
-常用机器人:下面的还没整理
+# 常用机器人:
+下面的还没整理
 @ComenBot:留言本
 @CommentsBot:留言本,所有留言在一个新建网页中显示
 @anycombot:自动加评论按钮,点赞按钮,分享facebook,twitter,vk按钮
