@@ -1,7 +1,7 @@
 🔥TRX能量 - 24小时自助ATM兑换机
 兑换机器人 - [@Richon888_bot](https://t.me/Richon888_bot)
 
-文章目录
+# 文章目录
 ​​telegram官方bot|机器人​​
 ​​群组抽奖机器人​​
 ​​协助管理群组机器人验证​​
@@ -32,7 +32,7 @@ TG的官网已经被墙了，所以这篇文章提供的链接可能无法正常
 
 bot机器人的使用命令在聊天发送框输入“/”后会有提示。/help是帮助命令，一般机器人都可以使用它 来 了解如何使用这个机器人|bot。Telegram 机器人是什么，能干什么这太复杂了。一时半会也说不清楚，懂得自然懂，不懂得自己去各大TG群组学习之后再在下面认领你喜欢的机器人。
 
-telegram官方bot|机器人
+## telegram官方bot|机器人
 @botfahter 管理机器人的官方bot，一般用不到它，放在第一位是因为要创建机器人的都要用到它。
 TG中文群组索引机器人bot
 @hao1234bot 【超级索引】：Telegram上的Hao123，频道大全，也有个频道，是发送关键词，然后BOT提供关键词相关群组的机器人。可以拉到群组使用。
@@ -138,7 +138,7 @@ RSS订阅机器人：
 @gdlink_bot GDlink：发送GD网盘单文件的分享链接给它，它会回复直链下载地址
 @GetPublicLinkBot:：将telegram文件转发给这个bot，它会生成外部下载链接让你可以用第三方下载工具（例如idm，迅雷等）下载，或者转存到你的GOOGLE云盘（需要先进行绑定）
 @MyPersonalBackupBot【MyBot】：在聊天中发送一个文件（文档、视频、照片、贴纸、音频、语音、gif），然后回复刚刚发送的文件，指令“save 文件名123”，那么以后发送“文件名123”给机器人，它会发送这个文件给你。
-下载YouTube视频音频机器人bot
+## 下载YouTube视频音频机器人bot
 @UploadsRobot【?UploadsBOT⚡️】：除了可以下YouTube，还可以代下直链文件。需要关注频道。有年龄等限制的视频可能无法下载。
 @TG_YouTubeBot【YouTube bot⚡️】：需要关注频道。有年龄等限制的视频可能无法下载。
 @YouTubeV2TGBot【YouTube】：需要关注频道。
@@ -165,7 +165,7 @@ RSS订阅机器人：
 @lang_translate_bot:翻译机器人,可以在群组操作
 @The_Translator_bot:翻译机器人,可以在群组操作
 @YTranslateBot:翻译
-频道机器人bot
+## 频道机器人bot
 投票
 
 @channellikebot:Channel Like Bot , Utilities,这个Bot在频道中发布任何帖子后，都会自动添加带有两个投票按钮的消息。不需要别的了
